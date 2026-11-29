@@ -83,3 +83,9 @@ Put HOLLY (one word) on 1-2 things per short: shop sign, shirt, box, jersey. The
 - Clothing can be realistic or simple; it varies.
 - Money-saver this allows: many shots can be one 2-credit still + camera move done in the
   edit (free), with only the key action moments as short animated clips.
+
+## Proper ending (user, Nov 29) — model: the posted Thanksgiving video
+- End on the REAL image(s) of the story with the heart logo over them, timed to the
+  song ("Blue") — the beat switch hits right as the real image appears.
+- No extra "thank you" / sequel cards needed. The user adds the song in CapCut;
+  always tell them the exact timestamp where the real image starts.

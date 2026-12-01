@@ -22,3 +22,11 @@ CALF: Old PS2-era video game style, low-poly 3D with visible flat polygon facets
 DAD: Old PS2-era video game character, low-poly 3D with visible flat polygon facets on the face, arms and clothes, simple painted textures, deep 3D lighting, matte skin. Not Pixar, not cartoon. A thin farmer in his forties, slightly hunched with a forward C curve, long arms, big hands. Short brown hair, light stubble, slender long face, shiny natural brown eyes, completely blank face, mouth closed. Faded denim work shirt, matte work jeans, brown boots, worn ball cap. Full body, standing, plain greyish-blue background, vertical 9:16.
 
 Emotion comes from the body (kneeling, head down, looking up, the hand on the shoulder), not the faces.
+
+## UPDATE (Dec 1): middle story is a kid's crayon drawing
+Style reference: assets/style_refs/CRAYON_god_style.png — thick waxy crayon scribble fill,
+bold black wobbly outlines, bright primary colors, scribbled blue sky, puffy outlined clouds,
+yellow-orange sun rays. Looks like a school kid drew it for Mom and it went on the fridge.
+(This style is the one exception to the blank-face rule: kid-drawing faces are simple and happy/sad.)
+Fast: each drawing ~1.5–2s with small camera moves. Stills only (2 credits each), no video clips.
+Opening: God appears (as in the reference) and says the user's line, then the boy's "phone call to God" plays.

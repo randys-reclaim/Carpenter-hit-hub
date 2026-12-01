@@ -2,6 +2,7 @@ import math, random, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, S, FPS, DUR = 1080, 1920, 2, 30, 23.0
+JIT = 1.6  # hand-drawn wobble in px; set 0 for smooth lines
 BG = (244, 239, 230)
 INK = (30, 30, 30)
 ACCENT = (214, 120, 40)
@@ -17,7 +18,7 @@ def prog(t, a, b): return ease((t - a) / (b - a))
 
 def jit(seed):
     r = random.Random(seed)
-    return lambda: r.uniform(-1.6, 1.6)
+    return lambda: r.uniform(-JIT, JIT)
 
 def figure(d, x, feet, h, armL, armR, legL, legR, seed, alpha=1.0, bob=0, face=False):
     if alpha <= 0: return
